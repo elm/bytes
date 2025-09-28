@@ -205,7 +205,7 @@ map func (Decoder decodeA) =
 
 {-| Combine two decoders.
 
-    import Bytes exposing (Endiannness(..))
+    import Bytes exposing (Endianness(..))
     import Bytes.Decode as Decode
 
     type alias Point = { x : Float, y : Float }
